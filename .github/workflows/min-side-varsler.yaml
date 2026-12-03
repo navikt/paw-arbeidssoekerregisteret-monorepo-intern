@@ -21,8 +21,24 @@ env:
   MODULE: min-side-varsler
   IMAGE_NAME: europe-north1-docker.pkg.dev/nais-management-233d/paw/paw-arbeidssoekerregisteret-min-side-varsler
 jobs:
+  verify-actions-lock:
+    name: Verify Actions lockfile
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify Actions lockfile
+        uses: github/gh-actions-lock@verify/v0.5.1
+        with:
+          args: --verify
   build:
     name: Build
+    needs: verify-actions-lock
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

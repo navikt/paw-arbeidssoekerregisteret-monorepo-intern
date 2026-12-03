@@ -6,84 +6,98 @@ workflows:
     '.github/workflows/api-start-stopp.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.2.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'nais/attest-sign@v2.1.5'
         - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
         - 'nais/login@v0'
     '.github/workflows/arbeidssoekere-synk-jobb.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.2.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'nais/attest-sign@v2.1.5'
         - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
         - 'nais/login@v0'
     '.github/workflows/bekreftelse-api.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.2.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'nais/attest-sign@v2.1.5'
         - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
         - 'nais/login@v0'
     '.github/workflows/bekreftelse-hendelsefilter.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.2.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'nais/attest-sign@v2.1.5'
         - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
         - 'nais/login@v0'
     '.github/workflows/bekreftelse-tjeneste.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.2.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'nais/attest-sign@v2.1.5'
         - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
         - 'nais/login@v0'
     '.github/workflows/bekreftelse-utgang.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.2.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'nais/attest-sign@v2.1.5'
         - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
         - 'nais/login@v0'
     '.github/workflows/bq-adapter.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.2.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'nais/attest-sign@v2.1.5'
         - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
         - 'nais/login@v0'
     '.github/workflows/dev-proxy.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.2.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'nais/attest-sign@v2.1.5'
         - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
         - 'nais/login@v0'
     '.github/workflows/dolly-api.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.2.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'nais/attest-sign@v2.1.5'
         - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
         - 'nais/login@v0'
     '.github/workflows/hendelselogg-backup.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.2.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'nais/attest-sign@v2.1.5'
         - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
         - 'nais/login@v0'
     '.github/workflows/hendelseprosessor.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.2.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'nais/attest-sign@v2.1.5'
         - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
         - 'nais/login@v0'
     '.github/workflows/kafka-key-generator.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.2.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'nais/attest-sign@v2.1.5'
         - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
         - 'nais/login@v0'
     '.github/workflows/min-side-varsler.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.2.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'nais/attest-sign@v2.1.5'
         - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
         - 'nais/login@v0'
     '.github/workflows/tilgangskontroll.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.2.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'nais/attest-sign@v2.1.5'
         - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
         - 'nais/login@v0'
@@ -144,6 +158,11 @@ dependencies:
         commit: 'sha1-4d04d5d9486b7bd6fa91e7baf45bbb4f8b9deedd'
         owner_id: 5429470
         repo_id: 288485773
+    'github/gh-actions-lock@verify/v0.5.1':
+        ref: 'verify/v0.5.1'
+        commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
+        owner_id: 9919
+        repo_id: 1217640442
     'google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093':
         ref: 'v3.0.0'
         commit: 'sha1-7c6bc770dae815cd3e89ee6cdf493a5fab2cc093'
