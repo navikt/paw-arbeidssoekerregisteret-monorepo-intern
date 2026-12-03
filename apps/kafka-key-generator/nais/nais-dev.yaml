@@ -108,6 +108,7 @@ spec:
         - application: paw-arbeidssoekerregisteret-api-egenvurdering
         - application: paw-arbeidssoekerregisteret-api-mine-stillinger
         - application: paw-arbeidssoekerregisteret-api-kartlegging
+        - application: paw-arbeidssoekerregisteret-tiltak-kafka-adapter
         - application: logging
           namespace: nais-system
         - application: dp-rapportering-personregister
