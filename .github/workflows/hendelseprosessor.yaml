@@ -50,7 +50,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7.0.1
       - name: Setup Java
-        uses: actions/setup-java@v6.2.0
+        uses: actions/setup-java@v6.3.0
         with:
           java-version: 21
           distribution: temurin
@@ -74,7 +74,7 @@ jobs:
         env:
           ORG_GRADLE_PROJECT_githubPassword: ${{ secrets.GITHUB_TOKEN }}
       - name: Attest and sign image
-        uses: nais/attest-sign@v2.1.5
+        uses: nais/attest-sign@v2.1.9
         with:
           image_ref: ${{ env.IMAGE_NAME }}@${{ env.DIGEST }}
 
@@ -91,7 +91,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7.0.1
       - name: Deploy to GCP
-        uses: nais/deploy/actions/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50 # v3
+        uses: nais/deploy/actions/deploy@v3
         env:
           CLUSTER: dev-gcp
           RESOURCE: apps/hendelseprosessor/nais/nais-dev.yaml
@@ -111,7 +111,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7.0.1
       - name: Deploy to GCP
-        uses: nais/deploy/actions/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50 # v3
+        uses: nais/deploy/actions/deploy@v3
         env:
           TEAM: paw
           CLUSTER: prod-gcp

@@ -5,101 +5,101 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/api-start-stopp.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.2.0'
+        - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
-        - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
+        - 'nais/attest-sign@v2.1.9'
+        - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/arbeidssoekere-synk-jobb.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.2.0'
+        - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
-        - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
+        - 'nais/attest-sign@v2.1.9'
+        - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/bekreftelse-api.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.2.0'
+        - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
-        - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
+        - 'nais/attest-sign@v2.1.9'
+        - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/bekreftelse-hendelsefilter.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.2.0'
+        - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
-        - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
+        - 'nais/attest-sign@v2.1.9'
+        - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/bekreftelse-tjeneste.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.2.0'
+        - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
-        - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
+        - 'nais/attest-sign@v2.1.9'
+        - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/bekreftelse-utgang.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.2.0'
+        - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
-        - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
+        - 'nais/attest-sign@v2.1.9'
+        - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/bq-adapter.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.2.0'
+        - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
-        - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
+        - 'nais/attest-sign@v2.1.9'
+        - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/dev-proxy.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.2.0'
+        - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
-        - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
+        - 'nais/attest-sign@v2.1.9'
+        - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/dolly-api.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.2.0'
+        - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
-        - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
+        - 'nais/attest-sign@v2.1.9'
+        - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/hendelselogg-backup.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.2.0'
+        - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
-        - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
+        - 'nais/attest-sign@v2.1.9'
+        - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/hendelseprosessor.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.2.0'
+        - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
-        - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
+        - 'nais/attest-sign@v2.1.9'
+        - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/kafka-key-generator.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.2.0'
+        - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
-        - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
+        - 'nais/attest-sign@v2.1.9'
+        - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/min-side-varsler.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.2.0'
+        - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
-        - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
+        - 'nais/attest-sign@v2.1.9'
+        - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/tilgangskontroll.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.2.0'
+        - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
-        - 'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
+        - 'nais/attest-sign@v2.1.9'
+        - 'nais/deploy@v3'
         - 'nais/login@v0'
 dependencies:
     'actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae':
@@ -127,9 +127,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/setup-java@v6.2.0':
-        ref: 'v6.2.0'
-        commit: 'sha1-77dd5b2ce225ea11469928ac317850245a74ae78'
+    'actions/setup-java@v6.3.0':
+        ref: 'v6.3.0'
+        commit: 'sha1-d1374f8ac74474200d16ef8ecee22c7ae7a51880'
         owner_id: 44036562
         repo_id: 196057608
     'aquasecurity/setup-trivy@3fb12ec12f41e471780db15c232d5dd185dcb514':
@@ -168,19 +168,19 @@ dependencies:
         commit: 'sha1-7c6bc770dae815cd3e89ee6cdf493a5fab2cc093'
         owner_id: 71461757
         repo_id: 407242578
-    'nais/attest-sign@v2.1.5':
-        ref: 'v2.1.5'
-        commit: 'sha1-c93befb357f8c0a18f5e96119729907b09cd45b4'
+    'nais/attest-sign@v2.1.9':
+        ref: 'v2.1.9'
+        commit: 'sha1-bd2c77d4b9823efbb63458e643ea4d5acab15734'
         owner_id: 29488289
         repo_id: 617411776
         uses:
             - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
             - 'aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25'
-            - 'oras-project/setup-oras@5e2f2482b30b0cb3e14e67f89a80c88c659a7c63'
+            - 'oras-project/setup-oras@ac735097e22fe643015b0d19645f7c9a69942128'
             - 'sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532'
-    'nais/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50':
-        ref: 'deploy-v3'
-        commit: 'sha1-6a9dcd6df697ec2d38edc78cadb0b9acd1232f50'
+    'nais/deploy@v3':
+        ref: 'v3'
+        commit: 'sha1-427e29c94d911626a023a76f402f6dcae1f840b7'
         owner_id: 29488289
         repo_id: 166402203
         uses:
@@ -199,9 +199,9 @@ dependencies:
         commit: 'sha1-fb8692f65df9c904e2cdac5d395630ac876abdcf'
         owner_id: 29488289
         repo_id: 1048418871
-    'oras-project/setup-oras@5e2f2482b30b0cb3e14e67f89a80c88c659a7c63':
-        ref: 'v2.0.3'
-        commit: 'sha1-5e2f2482b30b0cb3e14e67f89a80c88c659a7c63'
+    'oras-project/setup-oras@ac735097e22fe643015b0d19645f7c9a69942128':
+        ref: 'v2.0.4'
+        commit: 'sha1-ac735097e22fe643015b0d19645f7c9a69942128'
         owner_id: 81890686
         repo_id: 590286646
     'sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532':
